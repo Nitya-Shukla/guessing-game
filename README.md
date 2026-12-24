@@ -1,6 +1,6 @@
-# Guessing Game - LangGraph Edition
+# Guessing Game (LangGraph agent)
 
-An AI-powered Guesser clone using LangGraph with a single agent + tools pattern, powered by Google's Gemini 2.5 Flash or OpenAI GPT models.
+An AI agent that guesses the character you are thinking of, built with LangGraph with a single agent + tools pattern, powered by Google's Gemini 2.5 Flash or OpenAI GPT models.
 
 ## Features
 
@@ -40,7 +40,7 @@ An AI-powered Guesser clone using LangGraph with a single agent + tools pattern,
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/glitchdoescode/guessing-game.git
+git clone https://github.com/Nitya-Shukla/guessing-game.git
 cd guessing-game
 ```
 
@@ -383,6 +383,6 @@ MIT License - Feel free to use, modify, and distribute!
 
 ---
 
-**Enjoy playing Guesser!** 🧞✨
+**Enjoy playing!** 🧞✨
 
 Made for a technical interview showcase - demonstrating LangGraph, multi-LLM support, and full-stack development.
